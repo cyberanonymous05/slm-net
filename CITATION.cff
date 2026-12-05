@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or benchmark, please cite the accompanying paper."
-title: "How much does deep learning improve the gridding of sparse bathymetric soundings? An open residual graph–Fourier neural operator and a region-held-out benchmark against tuned geostatistics"
+title: "Gridding sparse bathymetric soundings with a residual graph–Fourier neural operator: a region-held-out benchmark against tuned geostatistics"
 authors:
   - family-names: "Sethupathy"
     given-names: "Dhanisha"

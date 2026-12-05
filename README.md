@@ -1,6 +1,6 @@
 # SLM-Net: code, benchmark and trained models for gridding sparse bathymetric soundings
 
-Accompanies the paper **"How much does deep learning improve the gridding of sparse bathymetric soundings? An open residual graph–Fourier neural operator and a region-held-out benchmark against tuned geostatistics"** by Dhanisha Sethupathy, Padmavathy T V (corresponding author,
+Accompanies the paper **"Gridding sparse bathymetric soundings with a residual graph–Fourier neural operator: a region-held-out benchmark against tuned geostatistics"** by Dhanisha Sethupathy, Padmavathy T V (corresponding author,
 padmavathy.tv@vit.ac.in), Adesh Kanna Prakash and Veer Pratap Singh, School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India.
 Submitted to *Computers & Geosciences*.
 
