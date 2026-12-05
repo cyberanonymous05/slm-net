@@ -1,0 +1,17 @@
+\begin{tabular}{lrrr}
+\toprule
+Variant (single seed) & RMSE change (\%) & 95\% CI & Wilcoxon $p$ \\
+\midrule
+no spectral loss & $-$0.1 & [$-$0.1, 0.0] & 0.035 \\
+MSE only (no gradient / spectral) & 0.0 & [$-$0.1, 0.0] & 0.135 \\
+full model, seed 2 (noise floor) & 0.0 & [$-$0.2, $+$0.2] & 0.720 \\
+no gradient loss & 0.0 & [0.0, $+$0.1] & 0.359 \\
+full model, seed 1 (noise floor) & $+$0.1 & [$-$0.2, $+$0.3] & 0.804 \\
+8 Fourier modes (vs. 16) & $+$0.1 & [$-$0.1, $+$0.2] & 0.277 \\
+full model, seed 3 (noise floor) & $+$0.1 & [$-$0.1, $+$0.4] & 0.599 \\
+$k_s=4$ neighbours (vs. 8) & $+$0.1 & [0.0, $+$0.3] & 0.421 \\
+1 graph layer (vs. 3) & $+$0.4 & [0.0, $+$0.8] & 0.121 \\
+no residual base (predict depth directly) & $+$0.6 & [0.0, $+$1.4] & 0.359 \\
+IDW base instead of TPS & $+$1.9 & [0.0, $+$4.0] & 0.303 \\
+\bottomrule
+\end{tabular}

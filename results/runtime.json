@@ -1,0 +1,866 @@
+[
+ {
+  "method": "slm_net (GPU)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.014362801040988415,
+  "peak_gpu_gb": 0.874471936
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.056699686974752694,
+  "peak_gpu_gb": 0.986604544
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.04999667900847271,
+  "peak_gpu_gb": 0.83180288
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0013360169832594693,
+  "peak_gpu_gb": 0.838788096
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0006502660107798874,
+  "peak_gpu_gb": 0.833671168
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.021053935983218253,
+  "peak_gpu_gb": 0.989462528
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.7230507989879698,
+  "peak_gpu_gb": 0.989497344
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.24350306199630722,
+  "peak_gpu_gb": 0.831852032
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.08859116799430922,
+  "peak_gpu_gb": 0.831852032
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 64,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0021873479709029198,
+  "peak_gpu_gb": 0.831852032
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.013587075984105468,
+  "peak_gpu_gb": 0.87509504
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.04698667302727699,
+  "peak_gpu_gb": 0.989072384
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.06634069496067241,
+  "peak_gpu_gb": 0.831803392
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.0018964010523632169,
+  "peak_gpu_gb": 0.845759488
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.0009042539750225842,
+  "peak_gpu_gb": 0.83396608
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.027279136003926396,
+  "peak_gpu_gb": 0.98946304
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.07821355800842866,
+  "peak_gpu_gb": 0.989498368
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.2787047949968837,
+  "peak_gpu_gb": 0.831852544
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.10991417401237413,
+  "peak_gpu_gb": 0.831852544
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 64,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.002546349016483873,
+  "peak_gpu_gb": 0.831852544
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.015039036981761456,
+  "peak_gpu_gb": 0.891835904
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.04790279205190018,
+  "peak_gpu_gb": 1.01136128
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.05927353794686496,
+  "peak_gpu_gb": 0.83180544
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.0020031119929626584,
+  "peak_gpu_gb": 0.866996224
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.0008445049752481282,
+  "peak_gpu_gb": 0.83598336
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.020384129020385444,
+  "peak_gpu_gb": 0.989465088
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.17175301403040066,
+  "peak_gpu_gb": 0.98950144
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.23806187900481746,
+  "peak_gpu_gb": 0.831854592
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.26225113502005115,
+  "peak_gpu_gb": 0.831854592
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 64,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.003601762990001589,
+  "peak_gpu_gb": 0.831854592
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.011617908021435142,
+  "peak_gpu_gb": 0.931421184
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.06468388298526406,
+  "peak_gpu_gb": 1.060171776
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.08092724700691178,
+  "peak_gpu_gb": 0.831809024
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.003835900977719575,
+  "peak_gpu_gb": 0.903467008
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.000600125000346452,
+  "peak_gpu_gb": 0.841575424
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.03206410101847723,
+  "peak_gpu_gb": 0.989468672
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.5823535319650546,
+  "peak_gpu_gb": 0.98950656
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.1774929899838753,
+  "peak_gpu_gb": 0.831858176
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.2291964940377511,
+  "peak_gpu_gb": 0.831858176
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 64,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.006512505002319813,
+  "peak_gpu_gb": 0.831858176
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.015604957996401936,
+  "peak_gpu_gb": 0.993235968
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.04091850097756833,
+  "peak_gpu_gb": 1.427561472
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.11054721300024539,
+  "peak_gpu_gb": 0.831852032
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0013109529973007739,
+  "peak_gpu_gb": 0.859689984
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0008229739614762366,
+  "peak_gpu_gb": 0.839323648
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.05194983200635761,
+  "peak_gpu_gb": 0.989708288
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.6698341179871932,
+  "peak_gpu_gb": 0.989841408
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.5451467050006613,
+  "peak_gpu_gb": 0.83204864
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.32637999195139855,
+  "peak_gpu_gb": 0.83204864
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 128,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.004358457983471453,
+  "peak_gpu_gb": 0.83204864
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.015512023004703224,
+  "peak_gpu_gb": 0.993859072
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.06242589495377615,
+  "peak_gpu_gb": 1.430029312
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.10751327098114416,
+  "peak_gpu_gb": 0.831852544
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.0016975010512396693,
+  "peak_gpu_gb": 0.887317504
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.000940903031732887,
+  "peak_gpu_gb": 0.840503296
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.05371845600893721,
+  "peak_gpu_gb": 0.9897088
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.09558875398943201,
+  "peak_gpu_gb": 0.989842432
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.5416815259959549,
+  "peak_gpu_gb": 0.832049152
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.29207303799921647,
+  "peak_gpu_gb": 0.832049152
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 128,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.004401360056363046,
+  "peak_gpu_gb": 0.832049152
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.015338698984123766,
+  "peak_gpu_gb": 1.060046848
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.05861114902654663,
+  "peak_gpu_gb": 1.50176512
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.16275109100388363,
+  "peak_gpu_gb": 0.831854592
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.0028105940436944366,
+  "peak_gpu_gb": 0.970522624
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.0007246210006996989,
+  "peak_gpu_gb": 0.848566272
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.05106555100064725,
+  "peak_gpu_gb": 0.989710848
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.21980793896364048,
+  "peak_gpu_gb": 0.989845504
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 128,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.3778943669749424,
+  "peak_gpu_gb": 0.8320512
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.018097084015607834,
+  "peak_gpu_gb": 1.202912768
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.0686339660314843,
+  "peak_gpu_gb": 1.653856256
+ },
+ {
+  "method": "slm_net (CPU, 6 threads)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.21471121098147705,
+  "peak_gpu_gb": 0.831858176
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.005510200979188085,
+  "peak_gpu_gb": 1.110274048
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.0011055810027755797,
+  "peak_gpu_gb": 0.870919168
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.05302576604299247,
+  "peak_gpu_gb": 0.989714432
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.5640631120186299,
+  "peak_gpu_gb": 0.989850624
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 128,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.27520835801260546,
+  "peak_gpu_gb": 0.832054784
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.023532980994787067,
+  "peak_gpu_gb": 1.472323584
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.08369729295372963,
+  "peak_gpu_gb": 3.195423744
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0034752519568428397,
+  "peak_gpu_gb": 0.866440192
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.0024609979591332376,
+  "peak_gpu_gb": 0.844893696
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.14556238404475152,
+  "peak_gpu_gb": 0.990691328
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.7795715620159172,
+  "peak_gpu_gb": 0.991217664
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 1.5333870649919845,
+  "peak_gpu_gb": 0.832835072
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 1.4059281700174324,
+  "peak_gpu_gb": 0.832835072
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 256,
+  "cov": 0.01,
+  "n_sensors": 41,
+  "seconds": 0.02202442497946322,
+  "peak_gpu_gb": 0.832835072
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.02545392798492685,
+  "peak_gpu_gb": 1.472946688
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.10362890001852065,
+  "peak_gpu_gb": 3.197891584
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.003773446020204574,
+  "peak_gpu_gb": 0.899441664
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.002443987992592156,
+  "peak_gpu_gb": 0.847581184
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.14801321999402717,
+  "peak_gpu_gb": 0.99069184
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.19823333399835974,
+  "peak_gpu_gb": 0.991218688
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 2.241016368032433,
+  "peak_gpu_gb": 0.832835584
+ },
+ {
+  "method": "tps_local (CPU/scipy)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 1.0201127029722556,
+  "peak_gpu_gb": 0.832835584
+ },
+ {
+  "method": "linear (CPU/scipy)",
+  "R": 256,
+  "cov": 0.02,
+  "n_sensors": 82,
+  "seconds": 0.010842191986739635,
+  "peak_gpu_gb": 0.832835584
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.02694386604707688,
+  "peak_gpu_gb": 1.474821632
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.10232728102710098,
+  "peak_gpu_gb": 3.20531456
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.006741986959241331,
+  "peak_gpu_gb": 0.99876864
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.002419307013042271,
+  "peak_gpu_gb": 0.85564416
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.1518663579481654,
+  "peak_gpu_gb": 0.990693888
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 0.2842473430209793,
+  "peak_gpu_gb": 0.99122176
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 256,
+  "cov": 0.05,
+  "n_sensors": 205,
+  "seconds": 1.1130630769766867,
+  "peak_gpu_gb": 0.832837632
+ },
+ {
+  "method": "slm_net (GPU)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.03546566900331527,
+  "peak_gpu_gb": 1.516767744
+ },
+ {
+  "method": "slm_net ensemble of 4 (GPU)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.12204232503427193,
+  "peak_gpu_gb": 3.256485888
+ },
+ {
+  "method": "tps_global (GPU)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.013388880004640669,
+  "peak_gpu_gb": 1.165389824
+ },
+ {
+  "method": "idw (GPU)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.003933286003302783,
+  "peak_gpu_gb": 0.877997056
+ },
+ {
+  "method": "kriging OK (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.16107812500558794,
+  "peak_gpu_gb": 0.990697472
+ },
+ {
+  "method": "anisotropic kriging (GPU+CPU fit)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.78186613204889,
+  "peak_gpu_gb": 0.99122688
+ },
+ {
+  "method": "GMT surface (CPU)",
+  "R": 256,
+  "cov": 0.1,
+  "n_sensors": 410,
+  "seconds": 0.6884375879890285,
+  "peak_gpu_gb": 0.832841216
+ }
+]

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the accompanying paper."
+title: "How much does deep learning improve the gridding of sparse bathymetric soundings? An open residual graph–Fourier neural operator and a region-held-out benchmark against tuned geostatistics"
+authors:
+  - family-names: "Sethupathy"
+    given-names: "Dhanisha"
+  - family-names: "T V"
+    given-names: "Padmavathy"
+  - family-names: "Kanna Prakash"
+    given-names: "Adesh"
+  - family-names: "Singh"
+    given-names: "Veer Pratap"
+license: MIT
+version: 2.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/cyberanonymous05/slm-net"

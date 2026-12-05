@@ -1,0 +1,20 @@
+# Conformal scale factors S: the 90% quantile, over all cells of the validation tiles, of |error| / ensemble standard deviation
+# (4-member ensembles, standard deviation with ddof=1, no test-time augmentation, 64 x 64 grids of about 1.86 km cells).
+# Approximate 90% interval: prediction +/- S * depth_std  (slmnet.predict --conformal_scale S --no_tta). Final models; generated 2026-12-04.
+model,checkpoints,layout,coverage_pct,conformal_scale_90,source
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",clustered,2.0,26.4,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",clustered,5.0,23.3,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",random,2.0,26.06,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",random,5.0,22.42,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",swaths,2.0,26.63,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",swaths,5.0,20.95,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",ship tracks,2.0,26.36,results/uq_cmp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",ship tracks,5.0,21.25,results/uq_cmp/calibration_per_tile.csv
+SLM-Net-FP,"runs/main_v3/slm_w64fp_s{0,1,2,3}.pt",real multibeam footprints,0.5,37.85,results/uq_fp/calibration_per_tile.csv
+SLM-Net-FP,"runs/main_v3/slm_w64fp_s{0,1,2,3}.pt",real multibeam footprints,1.0,31.08,results/uq_fp/calibration_per_tile.csv
+SLM-Net-FP,"runs/main_v3/slm_w64fp_s{0,1,2,3}.pt",real multibeam footprints,2.0,29.66,results/uq_fp/calibration_per_tile.csv
+SLM-Net-FP,"runs/main_v3/slm_w64fp_s{0,1,2,3}.pt",real multibeam footprints,5.0,28.74,results/uq_fp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",real multibeam footprints,0.5,37.97,results/uq_fp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",real multibeam footprints,1.0,27.84,results/uq_fp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",real multibeam footprints,2.0,28.45,results/uq_fp/calibration_per_tile.csv
+SLM-Net,"runs/main_v3/slm_w64_s{0,1,2,3}.pt",real multibeam footprints,5.0,25.79,results/uq_fp/calibration_per_tile.csv

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slmnet"
+version = "2.0.0"
+description = "SLM-Net: a residual graph-Fourier neural operator and an open benchmark for gridding sparse bathymetric soundings"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Dhanisha Sethupathy" }, { name = "Padmavathy T V" }, { name = "Adesh Kanna Prakash" }, { name = "Veer Pratap Singh" }]
+keywords = ["bathymetry", "neural operator", "kriging", "spatial interpolation", "uncertainty", "benchmark"]
+dependencies = ["torch>=2.3", "numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "matplotlib>=3.8", "netCDF4>=1.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "pykrige>=1.7"]
+
+[project.scripts]
+slmnet-grid = "slmnet.predict:main"
+
+[tool.setuptools.packages.find]
+include = ["slmnet*"]

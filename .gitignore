@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/etopo/*.npz
+runs/
+results/*.tmp
+data/
+build/
+*.egg-info/
+.pytest_cache/
+results/_superseded/
+gmt.history

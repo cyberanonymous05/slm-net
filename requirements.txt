@@ -1,0 +1,9 @@
+# Tested with Python 3.11, CUDA 12.8 (RTX 3090). CPU-only also works for evaluation and the unit tests.
+torch>=2.3
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+netCDF4>=1.6        # OPeNDAP access to NOAA ETOPO 2022
+pykrige>=1.7        # only used by the unit tests (cross-check of the GPU kriging implementation)
+pytest>=8.0

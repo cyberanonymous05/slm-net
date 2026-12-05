@@ -1,0 +1,23 @@
+\begin{tabular}{lrr}
+\toprule
+Method & Mean tile RMSE (m) & vs.\ best classical$^{a}$ (\%) \\
+\midrule
+SLM-Net-FP (real footprints) & 156.7 & $-$4.8 [$-$8.9, $-$0.1] \\
+SLM-Net (ensemble) & 157.6 & $-$4.3 [$-$9.7, $+$3.1] \\
+GNN-only & 157.9 & $-$4.1 [$-$9.6, $+$0.9] \\
+SLM-Net & 158.8 & $-$3.5 [$-$8.9, $+$3.8] \\
+U-Net & 160.7 & $-$2.4 [$-$10.2, $+$3.3] \\
+U-Net (wide) & 162.7 & $-$1.2 [$-$8.2, $+$5.5] \\
+GMT surface & 163.1 & $-$1.0 [$-$10.9, $+$5.6] \\
+Anisotropic kriging & 164.6 & -- \\
+FNO-only & 166.0 & $+$0.9 [$-$4.5, $+$7.8] \\
+Attentive NP & 169.2 & $+$2.8 [$-$2.4, $+$11.4] \\
+Ordinary kriging & 174.7 & $+$6.1 [$-$2.6, $+$24.4] \\
+Thin-plate spline & 174.9 & $+$6.2 [$-$3.1, $+$16.4] \\
+Linear & 175.6 & -- \\
+Local TPS & 180.6 & -- \\
+Nearest & 186.2 & -- \\
+IDW & 193.8 & -- \\
+Universal kriging & 233.3 & -- \\
+\bottomrule
+\end{tabular}

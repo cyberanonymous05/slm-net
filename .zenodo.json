@@ -1,0 +1,13 @@
+{
+  "title": "SLM-Net: code, benchmark and trained models for gridding sparse bathymetric soundings",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Sethupathy, Dhanisha", "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India"},
+    {"name": "T V, Padmavathy", "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India"},
+    {"name": "Kanna Prakash, Adesh", "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India"},
+    {"name": "Singh, Veer Pratap", "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology, Chennai, India"}
+  ],
+  "license": "MIT",
+  "keywords": ["bathymetry", "neural operator", "kriging", "spatial interpolation", "uncertainty quantification", "benchmark", "GMT"],
+  "description": "Python package, benchmark pipeline and trained checkpoints accompanying the Computers & Geosciences manuscript on SLM-Net. Grids scattered soundings (lon, lat, depth) to a regular grid with an optional ensemble uncertainty map and approximate 90% intervals; includes nine tuned classical gridders (incl. GMT surface and ordinary, universal and anisotropic kriging), deep baselines, and every script that produces the paper's tables and figures."
+}

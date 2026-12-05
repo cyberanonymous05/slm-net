@@ -1,0 +1,80 @@
+{
+ "region": "mar_north",
+ "lat0": 30,
+ "lon0": -44,
+ "kind": "ridge",
+ "crop": [
+  0,
+  959,
+  0,
+  960
+ ],
+ "cov": 0.02,
+ "seed": 0,
+ "n_soundings": 1147,
+ "surveyed_frac": 0.4091077945776851,
+ "windows": {
+  "slm_net_fp": {
+   "windows": 49,
+   "zoomed": 5,
+   "empty": 0
+  },
+  "slm_net": {
+   "windows": 49,
+   "zoomed": 5,
+   "empty": 0
+  },
+  "ok": {
+   "windows": 49,
+   "zoomed": 5,
+   "empty": 0
+  },
+  "ok_aniso": {
+   "windows": 49,
+   "zoomed": 5,
+   "empty": 0
+  }
+ },
+ "lattice_surveyed_frac": 0.41874128312412834,
+ "near_km": 5,
+ "far_km": 20,
+ "share_far": 0.19066410323253388,
+ "methods": {
+  "slm_net_fp": {
+   "rmse": 285.83129458525065,
+   "covered": 1.0,
+   "rmse_near": 203.013142609327,
+   "rmse_far": 367.24780605752454,
+   "seconds": 11.929406881332397
+  },
+  "slm_net": {
+   "rmse": 283.13390664640576,
+   "covered": 1.0,
+   "rmse_near": 202.02993890235066,
+   "rmse_far": 365.1605906189066,
+   "seconds": 13.029253482818604
+  },
+  "ok": {
+   "rmse": 286.737580951701,
+   "covered": 1.0,
+   "rmse_near": 204.53559295935565,
+   "rmse_far": 363.5696395680781,
+   "seconds": 47.3478524684906
+  },
+  "ok_aniso": {
+   "rmse": 289.07807785605456,
+   "covered": 1.0,
+   "rmse_near": 206.1092896533141,
+   "rmse_far": 381.0550879876633,
+   "seconds": 48.32826828956604
+  },
+  "gmt": {
+   "rmse": 291.81756591796875,
+   "covered": 1.0,
+   "rmse_near": 217.02110290527344,
+   "rmse_far": 360.27435302734375,
+   "seconds": 32.856828689575195
+  }
+ },
+ "common_frac": 1.0
+}

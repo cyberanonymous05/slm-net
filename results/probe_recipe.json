@@ -1,0 +1,20 @@
+{
+ "arms": {
+  "R0": {
+   "mean_rmse": 131.63479614257812,
+   "mean_change_vs_R0_pct": 0.0,
+   "better_in": 0
+  },
+  "R1": {
+   "mean_rmse": 129.99937438964844,
+   "mean_change_vs_R0_pct": -1.237361192703247,
+   "better_in": 20
+  },
+  "R2": {
+   "mean_rmse": 129.7681884765625,
+   "mean_change_vs_R0_pct": -1.4191633462905884,
+   "better_in": 19
+  }
+ },
+ "adopt": "R2"
+}

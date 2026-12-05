@@ -1,0 +1,7 @@
+# Trained weights (*.pt) are archived on Zenodo, not in git, so Git LFS is not needed.
+* text=auto
+*.npy binary
+*.npz binary
+*.pdf binary
+*.png binary
+*.jpeg binary
