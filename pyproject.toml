@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "slmnet"
-version = "2.0.0"
+version = "2.0.1"
 description = "SLM-Net: a residual graph-Fourier neural operator and an open benchmark for gridding sparse bathymetric soundings"
 readme = "README.md"
 license = { text = "MIT" }
