@@ -39,7 +39,7 @@ def fig_main(df, out):
             ax.plot(g["cov"] * 100, g["mean"], color=sty["color"], marker=sty["marker"], ls=sty["ls"], label=ps.label(m), zorder=3 if m == "slm_net" else 2)
             ax.fill_between(g["cov"] * 100, g["lo"], g["hi"], color=sty["color"], alpha=0.12, lw=0)
         ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xticks([0.5, 1, 2, 5, 10]); ax.set_xticklabels(["0.5", "1", "2", "5", "10"])
-        ax.minorticks_off(); ax.set_title(STRAT_NAME[st], fontsize=7.5); ax.set_xlabel("Sensor coverage (%)")
+        ax.minorticks_off(); ax.set_title(STRAT_NAME[st], fontsize=7.5); ax.set_xlabel("Coverage (%)")
     axs[0].set_ylabel("RMSE (m, region mean)")
     h, l = axs[0].get_legend_handles_labels()
     fig.legend(h, l, loc="upper center", ncol=6, bbox_to_anchor=(0.5, 1.12))
@@ -67,7 +67,7 @@ def fig_gain(df, out, method="slm_net", ref="tps_gpu"):
             if not np.isnan(M[i, j]):
                 ax.text(j, i, f"{M[i, j]:.0f}" + ("*" if sig[i, j] else ""), ha="center", va="center", fontsize=7, color=ps.INK)
     ax.set_xticks(range(len(COVS))); ax.set_xticklabels([f"{c*100:g}" for c in COVS]); ax.set_yticks(range(len(STRATS))); ax.set_yticklabels([STRAT_NAME[s] for s in STRATS])
-    ax.set_xlabel("Sensor coverage (%)"); ax.grid(False)
+    ax.set_xlabel("Sounding coverage (%)"); ax.grid(False)
     for sp in ax.spines.values():
         sp.set_visible(False)
     cb = fig.colorbar(im, ax=ax, fraction=0.05, pad=0.03); cb.set_label("RMSE change vs. TPS (%)", fontsize=7); cb.outline.set_visible(False)
@@ -283,7 +283,7 @@ def fig_ablation(st, out):
     ax.hlines(y, st.lo, st.hi, color=ps.BLUE, lw=1.6)
     ax.plot(st.rel_change_pct, y, "o", color=ps.BLUE)
     ax.axvline(0, color=ps.INK2, lw=0.7)
-    ax.set_yticks(y); ax.set_yticklabels([abl_name(m).replace("$", "") for m in st.method], fontsize=6.5)
+    ax.set_yticks(y); ax.set_yticklabels([abl_name(m) for m in st.method], fontsize=6.5)
     ax.set_xlabel("RMSE change vs. full SLM-Net (%)"); ax.grid(axis="y", visible=False)
     fig.savefig(out); plt.close(fig)
 
@@ -388,7 +388,7 @@ def fig_detail(df, out, method="slm_net", ref="best_classical", conds=((0.05, "r
         res[(c, s)] = mu
     ax.axhline(0, color=ps.INK2, lw=0.6)
     ax.set_xticks(range(nbins)); ax.set_xticklabels(["smooth\n(low detail)", "medium", "rough\n(high detail)"][:nbins])
-    ax.set_ylabel(f"RMSE change vs. {'best classical' if ref == 'best_classical' else ps.label(ref)} (%)"); ax.set_xlabel("Tile detail index tercile"); ax.legend(loc="best", fontsize=6.3)
+    ax.set_ylabel(f"RMSE change vs. {'oracle' if ref == 'best_classical' else ps.label(ref)} (%)"); ax.set_xlabel("Tile detail index tercile"); ax.legend(loc="best", fontsize=6.3)
     fig.savefig(out); plt.close(fig)
     return res
 
@@ -463,7 +463,8 @@ def table_savings(se, out, tag=""):
         for c in COVS:
             r = se[(se.strategy == st) & np.isclose(se["cov"], c)]
             if len(r):
-                r = r.iloc[0]; cells.append(f"{r.factor:.2f} [{r.lo:.2f}, {r.hi:.2f}]" + ("$^\\dagger$" if r.extrapolated else ""))
+                r = r.iloc[0]; hi = "$\\infty$" if not np.isfinite(r.hi) else f"{r.hi:.2f}"
+                cells.append(f"{r.factor:.2f} [{r.lo:.2f}, {hi}]" + ("$^\\dagger$" if r.extrapolated else ""))
             else:
                 cells.append("--")
         rows.append(STRAT_NAME[st] + " & " + " & ".join(cells) + " \\\\")
@@ -546,7 +547,7 @@ def fig_scaling(df_main, out):
         ax.errorbar([pre[0] * 1.04], [pre[1]], yerr=[[pre[1] - pre[2]], [pre[3] - pre[1]]], color=ps.ORANGE, marker="s", ls="none", capsize=2, label="synthetic pre-training + fine-tuning")
         ax.legend(fontsize=6.2, loc="best")
     ax.axhline(0, color=ps.INK2, lw=0.6); ax.set_xscale("log"); ax.set_xticks(x); ax.set_xticklabels([str(v) for v in x])
-    ax.set_xlabel("Training tiles"); ax.set_ylabel("RMSE change vs. best classical (%)")
+    ax.set_xlabel("Training tiles"); ax.set_ylabel("RMSE change vs. oracle (%)")
     fig.savefig(out); plt.close(fig)
     return pts + ([("pre",) + pre] if pre else [])
 
@@ -559,7 +560,7 @@ def table_s2r(df_main, out):
     real = rd("results/abl/main.csv"); real = real[(real.method == "slm_net") & (real.seed == 0)]
     d = rd("results/s2r/main.csv"); d = d[d.method == "slm_net"]
     g_s, g_r = _gain_over_best(d, ref), _gain_over_best(real, ref)
-    open(out, "w").write("\\begin{tabular}{lr}\n\\toprule\nTraining data & RMSE vs. best classical (\\%)\\\\\n\\midrule\n"
+    open(out, "w").write("\\begin{tabular}{lr}\n\\toprule\nTraining data & RMSE vs. oracle (\\%)\\\\\n\\midrule\n"
                          f"Procedural synthetic terrain (8000 steps) & {g_s[0]:+.1f} [{g_s[1]:+.1f}, {g_s[2]:+.1f}] \\\\\nReal ETOPO tiles (8000 steps) & {g_r[0]:+.1f} [{g_r[1]:+.1f}, {g_r[2]:+.1f}] \\\\\n\\bottomrule\n\\end{{tabular}}\n")
     return g_s, g_r
 
