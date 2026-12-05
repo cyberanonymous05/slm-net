@@ -11,6 +11,7 @@ authors:
   - family-names: "Singh"
     given-names: "Veer Pratap"
 license: MIT
+doi: "10.5281/zenodo.24870891"
 version: 2.0.0
 date-released: 2026-12-03
 repository-code: "https://github.com/cyberanonymous05/slm-net"

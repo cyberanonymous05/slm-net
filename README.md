@@ -12,7 +12,7 @@ figures from public data.
 
 * **Dataset:** not included. `python -m slmnet.data_real` and the other `slmnet.data_*` modules rebuild it (about 420 MB) from
   the public ETOPO 2022 and GMRT services; see Quick start and `scripts/reproduce.sh`.
-* **Trained models:** archived at Zenodo (DOI: to be added). Unzip the archive in the repository root so that the checkpoints
+* **Trained models:** archived at Zenodo, [doi:10.5281/zenodo.24870891](https://doi.org/10.5281/zenodo.24870891) (`SLM-Net_trained_models.zip`). Unzip the archive in the repository root so that the checkpoints
   are in `runs/main_v3/`.
 
 ## What is in the box
